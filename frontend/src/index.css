@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #eef2f7;
+  color: #1f2937;
+}
+
+.navbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 0 35px;
+  gap: 25px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-box button {
+  border-radius: 0 8px 8px 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.store-page {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+}
+
+.sidebar {
+  width: 230px;
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  height: fit-content;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar h3 {
+  margin-bottom: 18px;
+  color: #111827;
+}
+
+.sidebar p {
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.sidebar p:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.hero-banner {
+  min-height: 280px;
+  background: linear-gradient(135deg, #60a5fa, #1e3a8a);
+  border-radius: 24px;
+  padding: 45px;
+  color: white;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.25);
+}
+
+.hero-banner span {
+  background: white;
+  color: #2563eb;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.hero-banner h1 {
+  font-size: 44px;
+  max-width: 520px;
+  margin: 18px 0 12px;
+}
+
+.hero-banner p {
+  font-size: 18px;
+  max-width: 560px;
+  color: #dbeafe;
+  margin-bottom: 22px;
+}
+
+.section-title {
+  margin: 25px 0 20px;
+  font-size: 28px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: 0.25s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-image {
+  height: 170px;
+  background: #f3f4f6;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.product-card strong {
+  display: block;
+  color: #ef4444;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.product-card small {
+  display: block;
+  color: #16a34a;
+  margin-bottom: 14px;
+}
+
+form {
+  width: 400px;
+  margin: 70px auto;
+  background: white;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+form input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.page {
+  padding: 35px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.empty {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.danger {
+  background: #dc2626;
+}
+
+.danger:hover {
+  background: #b91c1c;
+}
+
+.status {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 18px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .store-page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .hero-banner h1 {
+    font-size: 32px;
+  }
+}
